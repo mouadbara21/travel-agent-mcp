@@ -1,0 +1,6 @@
+venv/
+reference/
+*.zip
+__pycache__/
+*.pyc
+logs/

@@ -1,0 +1,8 @@
+langchain
+langchain-ollama
+langchain-openai
+langchain-mcp-adapters
+langgraph
+mcp
+streamlit
+httpx
